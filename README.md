@@ -1,11 +1,11 @@
-Shop Management — Flask + Postgres/SQLite
+**Shop Management — Flask + Postgres/SQLite**
 
-Overview
+**Overview**
 - Minimal shop-management app with Customers, Products, and Sales.
 - Uses a DB adapter in `db.py` which prefers PostgreSQL when `.env` is provided, otherwise falls back to a local SQLite DB file.
 - A lightweight Flask web UI is available in `webapp/` (Bootstrap-based templates).
 
-Prerequisites
+**Prerequisites**
 - Python 3.8+ installed
 - Git (optional)
 - Docker & Docker Compose (optional, for running Postgres locally)
@@ -65,7 +65,7 @@ DB_PASSWORD=shop_pass_2024
 
 4. Restart the Flask app (so it picks up `.env`) or run it after the DB is ready.
 
-Notes
+**Notes**
 - If the app cannot connect to Postgres using the values in `.env`, it will fall back to a local SQLite file named `shop_management.db` in the project folder.
 - The app creates tables automatically at startup using `db.create_tables()`.
 
